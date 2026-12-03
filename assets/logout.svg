@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="44" viewBox="0 0 860 44" role="img" aria-label="logout, connection to tty1 closed">
+<style>
+.t{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace;font-size:13px;fill:#4f7a4f}
+.g{fill:#3fb950}
+.cur{animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+</style>
+<rect x=".5" y=".5" width="859" height="43" rx="8" fill="#070b07" stroke="#1f3d1f"/>
+<text class="t" x="20" y="27"><tspan class="g">$</tspan> logout · Connection to tty1 closed.<tspan class="g cur">_</tspan></text>
+<text class="t" x="840" y="27" text-anchor="end">no cookies, only circuits</text><g fill="#3fb950"><rect x="604" y="16" width="9" height="13" fill-opacity=".2"/><rect x="613" y="16" width="9" height="13" fill-opacity=".45"/><rect x="622" y="16" width="9" height="13" fill-opacity=".7"/><rect x="631" y="16" width="9" height="13"/></g>
+</svg>
