@@ -1,0 +1,34 @@
+name: contribution card
+
+on:
+  schedule:
+    - cron: "30 0 * * *" # 06:00 IST every day
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [scripts/contrib.py, .github/workflows/contrib.yml]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: contrib-card
+  cancel-in-progress: true
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Render assets/contrib.svg
+        run: python3 scripts/contrib.py --out assets/contrib.svg
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Commit if it changed
+        run: |
+          git diff --quiet -- assets/contrib.svg && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/contrib.svg
+          git commit -m "Update contribution card"
+          git push
