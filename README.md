@@ -16,8 +16,11 @@ lone@detective:~$ ls ~/projects
   <a href="mailto:me@lonedetective.moe"><img src="https://img.shields.io/badge/email-070B07?style=flat-square&logo=gmail&logoColor=3FB950" alt="email"></a>
   <a href="https://x.com/detective_lone"><img src="https://img.shields.io/badge/@detective__lone-070B07?style=flat-square&logo=x&logoColor=3FB950" alt="X"></a>
   <a href="https://www.linkedin.com/in/nahal786/"><img src="https://img.shields.io/badge/linkedin-070B07?style=flat-square&logoColor=3FB950" alt="LinkedIn"></a>
-  <a href="https://discordid.netlify.app/?id=443309440410583060"><img src="https://img.shields.io/badge/discord-lonedetective-070B07?style=flat-square&logo=discord&logoColor=3FB950&labelColor=070B07" alt="Discord: lonedetective"></a>
   <a href="https://ffstudios.io/"><img src="https://img.shields.io/badge/FutureForge_Studios-070B07?style=flat-square&logoColor=3FB950" alt="FutureForge Studios"></a>
+</p>
+
+<p align="center">
+  <a href="https://discord.com/users/443309440410583060"><img src="https://lanyard.cnrad.dev/api/443309440410583060?theme=dark&bg=070B07&borderRadius=8px&hideActivity=whenNotUsed" alt="Discord: lonedetective, live status"></a>
 </p>
 
 <img src="assets/logout.svg" alt="logout" width="100%">
