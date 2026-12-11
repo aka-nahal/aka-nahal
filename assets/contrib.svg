@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="240" viewBox="0 0 860 240" role="img" aria-label="3,574 contributions since 2018, current streak 18 days, longest 55 days">
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="240" viewBox="0 0 860 240" role="img" aria-label="3,618 contributions since 2018, current streak 19 days, longest 55 days">
 <style>
 .rain line{animation:fall linear infinite}
 @keyframes fall{from{transform:translateY(-30px)}to{transform:translateY(250px)}}
@@ -46,16 +46,16 @@
 </g>
 <rect width="860" height="24" fill="#0b130b"/><line x1="0" y1="24.5" x2="860" y2="24.5" stroke="#1f3d1f"/>
 <text class="t dim s" x="430.0" y="16" text-anchor="middle">tty2 — lone@detective: ~/contrib</text>
-<text class="t dim s" x="844" y="16" text-anchor="end">synced dec 10</text>
+<text class="t dim s" x="844" y="16" text-anchor="end">synced dec 11</text>
 <text class="t dim m" x="32" y="52"><tspan fill="#3fb950">$</tspan> git log --author=lone | streak</text>
 <text class="t dim s" x="32" y="86">current streak</text>
-<text class="t" x="30" y="138" font-size="54" font-weight="700" filter="url(#glow)">18</text>
+<text class="t" x="30" y="138" font-size="54" font-weight="700" filter="url(#glow)">19</text>
 <text class="t m" x="102" y="138">days</text>
-<text class="t dim s" x="32" y="158">nov 23 → dec 10</text>
+<text class="t dim s" x="32" y="158">nov 23 → dec 11</text>
 <line x1="32" y1="174.5" x2="214" y2="174.5" stroke="#1f3d1f"/>
 <text class="t dim s" x="32" y="194">longest</text><text class="t dim s" x="146" y="194">total</text>
 <text class="t" x="32" y="216" font-size="20" font-weight="700">55d</text>
-<text class="t" x="146" y="216" font-size="20" font-weight="700">3,574</text>
+<text class="t" x="146" y="216" font-size="20" font-weight="700">3,618</text>
 <text class="t dim" x="32" y="230" font-size="10">sep 21 → nov 14</text>
 <text class="t dim" x="146" y="230" font-size="10">since 2018</text>
 <g class="col" style="animation-delay:0.00s">
@@ -283,7 +283,7 @@
 <rect x="514" y="76" width="9" height="9" rx="1.5" fill="#3fb950" fill-opacity="0.08"><title>0 on 2026-05-24</title></rect>
 <rect x="514" y="87" width="9" height="9" rx="1.5" fill="#3fb950" fill-opacity="0.08"><title>0 on 2026-05-25</title></rect>
 <rect x="514" y="98" width="9" height="9" rx="1.5" fill="#3fb950" fill-opacity="0.08"><title>0 on 2026-05-26</title></rect>
-<rect x="514" y="109" width="9" height="9" rx="1.5" fill="#3fb950" fill-opacity="0.74"><title>9 on 2026-05-27</title></rect>
+<rect x="514" y="109" width="9" height="9" rx="1.5" fill="#3fb950" fill-opacity="0.5"><title>9 on 2026-05-27</title></rect>
 <rect x="514" y="120" width="9" height="9" rx="1.5" fill="#3fb950" fill-opacity="0.08"><title>0 on 2026-05-28</title></rect>
 <rect x="514" y="131" width="9" height="9" rx="1.5" fill="#3fb950" fill-opacity="0.08"><title>0 on 2026-05-29</title></rect>
 <rect x="514" y="142" width="9" height="9" rx="1.5" fill="#3fb950" fill-opacity="0.08"><title>0 on 2026-05-30</title></rect>
@@ -293,7 +293,7 @@
 <rect x="525" y="76" width="9" height="9" rx="1.5" fill="#3fb950" fill-opacity="1"><title>29 on 2026-05-31</title></rect>
 <rect x="525" y="87" width="9" height="9" rx="1.5" fill="#3fb950" fill-opacity="0.5"><title>8 on 2026-06-01</title></rect>
 <rect x="525" y="98" width="9" height="9" rx="1.5" fill="#3fb950" fill-opacity="0.74"><title>14 on 2026-06-02</title></rect>
-<rect x="525" y="109" width="9" height="9" rx="1.5" fill="#3fb950" fill-opacity="0.74"><title>9 on 2026-06-03</title></rect>
+<rect x="525" y="109" width="9" height="9" rx="1.5" fill="#3fb950" fill-opacity="0.5"><title>9 on 2026-06-03</title></rect>
 <rect x="525" y="120" width="9" height="9" rx="1.5" fill="#3fb950" fill-opacity="0.08"><title>0 on 2026-06-04</title></rect>
 <rect x="525" y="131" width="9" height="9" rx="1.5" fill="#3fb950" fill-opacity="0.74"><title>15 on 2026-06-05</title></rect>
 <rect x="525" y="142" width="9" height="9" rx="1.5" fill="#3fb950" fill-opacity="0.08"><title>0 on 2026-06-06</title></rect>
@@ -318,7 +318,7 @@
 </g>
 <g class="col" style="animation-delay:0.84s">
 <rect x="558" y="76" width="9" height="9" rx="1.5" fill="#3fb950" fill-opacity="0.5"><title>6 on 2026-06-21</title></rect>
-<rect x="558" y="87" width="9" height="9" rx="1.5" fill="#3fb950" fill-opacity="0.74"><title>9 on 2026-06-22</title></rect>
+<rect x="558" y="87" width="9" height="9" rx="1.5" fill="#3fb950" fill-opacity="0.5"><title>9 on 2026-06-22</title></rect>
 <rect x="558" y="98" width="9" height="9" rx="1.5" fill="#3fb950" fill-opacity="0.08"><title>0 on 2026-06-23</title></rect>
 <rect x="558" y="109" width="9" height="9" rx="1.5" fill="#3fb950" fill-opacity="0.08"><title>0 on 2026-06-24</title></rect>
 <rect x="558" y="120" width="9" height="9" rx="1.5" fill="#3fb950" fill-opacity="0.08"><title>0 on 2026-06-25</title></rect>
@@ -439,7 +439,7 @@
 <g class="col" style="animation-delay:1.23s">
 <rect x="701" y="76" width="9" height="9" rx="1.5" fill="#3fb950" fill-opacity="0.08"><title>0 on 2026-09-20</title></rect>
 <rect x="701" y="87" width="9" height="9" rx="1.5" fill="#3fb950" fill-opacity="0.74"><title>14 on 2026-09-21</title></rect>
-<rect x="701" y="98" width="9" height="9" rx="1.5" fill="#3fb950" fill-opacity="0.74"><title>9 on 2026-09-22</title></rect>
+<rect x="701" y="98" width="9" height="9" rx="1.5" fill="#3fb950" fill-opacity="0.5"><title>9 on 2026-09-22</title></rect>
 <rect x="701" y="109" width="9" height="9" rx="1.5" fill="#3fb950" fill-opacity="0.74"><title>15 on 2026-09-23</title></rect>
 <rect x="701" y="120" width="9" height="9" rx="1.5" fill="#3fb950" fill-opacity="1"><title>29 on 2026-09-24</title></rect>
 <rect x="701" y="131" width="9" height="9" rx="1.5" fill="#3fb950" fill-opacity="0.74"><title>17 on 2026-09-25</title></rect>
@@ -524,7 +524,7 @@
 <rect class="hot" x="800" y="87" width="9" height="9" rx="1.5" fill="#3fb950" fill-opacity="0.28"><title>1 on 2026-11-23</title></rect>
 <rect class="hot" x="800" y="98" width="9" height="9" rx="1.5" fill="#3fb950" fill-opacity="0.28"><title>1 on 2026-11-24</title></rect>
 <rect class="hot" x="800" y="109" width="9" height="9" rx="1.5" fill="#3fb950" fill-opacity="1"><title>43 on 2026-11-25</title></rect>
-<rect class="hot" x="800" y="120" width="9" height="9" rx="1.5" fill="#3fb950" fill-opacity="0.74"><title>9 on 2026-11-26</title></rect>
+<rect class="hot" x="800" y="120" width="9" height="9" rx="1.5" fill="#3fb950" fill-opacity="0.5"><title>9 on 2026-11-26</title></rect>
 <rect class="hot" x="800" y="131" width="9" height="9" rx="1.5" fill="#3fb950" fill-opacity="0.74"><title>18 on 2026-11-27</title></rect>
 <rect class="hot" x="800" y="142" width="9" height="9" rx="1.5" fill="#3fb950" fill-opacity="0.74"><title>14 on 2026-11-28</title></rect>
 </g>
@@ -542,9 +542,10 @@
 <rect class="hot" x="822" y="87" width="9" height="9" rx="1.5" fill="#3fb950" fill-opacity="0.5"><title>5 on 2026-12-07</title></rect>
 <rect class="hot" x="822" y="98" width="9" height="9" rx="1.5" fill="#3fb950" fill-opacity="0.74"><title>14 on 2026-12-08</title></rect>
 <rect class="hot" x="822" y="109" width="9" height="9" rx="1.5" fill="#3fb950" fill-opacity="0.5"><title>6 on 2026-12-09</title></rect>
-<rect class="hot" x="822" y="120" width="9" height="9" rx="1.5" fill="#3fb950" fill-opacity="1"><title>25 on 2026-12-10</title></rect>
+<rect class="hot" x="822" y="120" width="9" height="9" rx="1.5" fill="#3fb950" fill-opacity="1"><title>33 on 2026-12-10</title></rect>
+<rect class="hot" x="822" y="131" width="9" height="9" rx="1.5" fill="#3fb950" fill-opacity="1"><title>36 on 2026-12-11</title></rect>
 </g>
-<rect class="cur" x="820.5" y="118.5" width="12" height="12" rx="2" fill="none" stroke="#3fb950"/>
+<rect class="cur" x="820.5" y="129.5" width="12" height="12" rx="2" fill="none" stroke="#3fb950"/>
 <text class="t dim" x="250" y="179" font-size="10">less</text>
 <rect x="280" y="171" width="9" height="9" rx="1.5" fill="#3fb950" fill-opacity="0.08"/>
 <rect x="291" y="171" width="9" height="9" rx="1.5" fill="#3fb950" fill-opacity="0.28"/>
@@ -552,7 +553,7 @@
 <rect x="313" y="171" width="9" height="9" rx="1.5" fill="#3fb950" fill-opacity="0.74"/>
 <rect x="324" y="171" width="9" height="9" rx="1.5" fill="#3fb950" fill-opacity="1"/>
 <text class="t dim" x="339" y="179" font-size="10">more</text>
-<text class="t dim s" x="831" y="179" text-anchor="end">3,077 in the last year · peak 453 on nov 07</text>
-<text class="t dim m" x="250" y="215">it rained 3,077 times this year.<tspan fill="#3fb950" class="cur">_</tspan></text>
+<text class="t dim s" x="831" y="179" text-anchor="end">3,121 in the last year · peak 453 on nov 07</text>
+<text class="t dim m" x="250" y="215">it rained 3,121 times this year.<tspan fill="#3fb950" class="cur">_</tspan></text>
 <rect width="860" height="240" fill="url(#scan)"/><rect width="860" height="240" fill="url(#vig)"/></g>
 <rect x=".5" y=".5" width="859" height="239" rx="10" fill="none" stroke="#1f3d1f"/></svg>
